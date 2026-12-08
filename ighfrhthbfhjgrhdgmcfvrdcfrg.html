@@ -21,10 +21,39 @@
                 <div class="card-body">
                     <h5 class="card-title" style="color:#FF5A43">Profile Details</h5>
                     <ul class="list-group list-group-flush">
-                        <
+                        <li class="list-group-item"><span class="card-label">Name</span>-</li><strong id="name"></strong>
+                        <li class="list-group-item"><span class="card-label">Relationship</span>-</li><strong id="relationship"></strong>
+                        <li class="list-group-item"><span class="card-label">Favorite Activity</span>-</li><strong id="activity"></strong>
+                        <li class="list-group-item"><span class="card-label">City</span>-</li><strong id="city"></strong>
+
+
                     </ul>
                 </div>
             </div>
+
+            <!-- Code Box -->
+             <div class="card shadow-sm" style="max-width:400px;">
+                <div class="card-body">
+                    <h6 style="color:#FF5A43;">Javascript Object Used</h6>
+                    <pre id="codeDisplay" class="bg-light p-3 rounded border mb-0"></pre>
+                </div>
+             </div>
         </div>
+        <script>
+const favouritePerson = {
+    name: "Alex",
+    relationship: "Sister",
+    activity: "Drawing",
+    city: "Austin"
+};
+
+document.getElementById("name").innerText = favouritePerson.name;
+document.getElementById("relationship").innerText = favouritePerson.relationship;
+
+document.getElementById("activity").innerText = favouritePerson["activity"];
+document.getElementById("city").innerText = favouritePerson["city"];
+
+document.getElementById("codeDisplay").innerText = JSON.stringify(favouritePerson, null, 2);
+        </script>
     </body>
 </html>
